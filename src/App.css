@@ -1,0 +1,7 @@
+   @font-face {
+        font-family: 'MyWebFont'; /* Choose a name for your font family */
+        src: url('../public/Seven\ Segment.ttf') format('truetype'); /* Specify the path to your .ttf file and its format */
+        /* You can also add other descriptors like font-weight and font-style if needed */
+        /* font-weight: normal; */
+        /* font-style: normal; */
+    }
